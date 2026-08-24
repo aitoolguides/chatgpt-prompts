@@ -1,4 +1,4 @@
-# ChatGPT提示词大全：中文Prompt完整使用指南！
+# <p align="center">ChatGPT提示词大全：中文Prompt完整使用指南！</p>
 
 很多人第一次使用ChatGPT时，都会遇到一个相似的问题：明明自己已经把要求发过去了，ChatGPT给出的回答却很空泛，要么答非所问，要么看起来内容很多，真正能用的部分却很少。
 
@@ -2319,3 +2319,12 @@ ChatGPT需要知道哪些背景？
 第一次生成的结果不理想时，也不需要立即放弃。你可以指出具体问题，让ChatGPT继续缩短、扩写、调整结构、修改语言或重新排版。
 
 提示词不是一次写完以后就永远不变的固定指令。它更像一份可以不断修改的任务说明。随着使用次数增加，你会逐渐知道哪些信息必须提前说明，哪些要求可以删除，以及怎样表达更容易得到自己真正需要的结果。
+
+## 跟ChatGPT提示词相关的其他文章：
+
+* <a href="https://github.com/aitoolguides/ai-tools-cn">国内AI工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-tools">国外AI工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-writing-tools">AI写作工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-drawing-tools">AI绘图工具盘点</a>
+* <a href="https://github.com/aitoolguides/ai-video-tools">AI视频工具盘点</a>
+* <a href="https://github.com/aitoolguides/chatgpt-plus">ChatGPT充值</a>
